@@ -29,7 +29,7 @@ Si conectas el repositorio en **Cloudflare Pages**:
 | **Build command** | `npm run build` |
 | **Build output directory** | `dist` |
 
-Incluye `public/_redirects` para enrutamiento SPA limpio.
+El archivo `wrangler.jsonc` ya configura `"not_found_handling": "single-page-application"` para el enrutamiento SPA nativo en Cloudflare Workers Static Assets.
 
 ---
 
